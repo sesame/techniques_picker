@@ -1,0 +1,13 @@
+[project]
+name = "techniques-picker"
+version = "0.1.0"
+description = "Add your description here"
+requires-python = ">=3.14"
+dependencies = [
+    "mitreattack-python>=5.2.1",
+]
+
+[dependency-groups]
+pytest = [
+    "pytest-datadir>=1.8.0",
+]
